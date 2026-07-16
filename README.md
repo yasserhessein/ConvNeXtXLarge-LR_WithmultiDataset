@@ -96,5 +96,3 @@ The ConvNeXt-XLarge model demonstrates:
 
 </div>
 
-
-**⭐ If you find this project useful, please consider giving it a star!**
